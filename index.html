@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Lens AI - Premium Analysis</title>
+    <!-- Pro Fonts: Poppins for English & Noto Nastaliq for Urdu -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="glass-container">
+    <!-- Language Toggle -->
+    <div class="lang-control">
+        <button onclick="switchLang('en')" id="en-btn" class="active">English</button>
+        <button onclick="switchLang('ur')" id="ur-btn">اردو</button>
+    </div>
+
+    <header>
+        <div class="logo">⚖️ Legal Lens AI</div>
+        <h1 id="main-title">Analysis Report</h1>
+    </header>
+
+    <div class="main-grid">
+        <!-- Member 2 Task: Fairness Score & Risk Badge -->
+        <div class="score-card">
+            <div class="circular-progress">
+                <span id="score-value">0%</span>
+            </div>
+            <h2 id="risk-level">Calculating...</h2>
+            <p id="recommendation-text"></p>
+        </div>
+
+        <!-- Member 2 Task: Warning & Pro Cards[cite: 3] -->
+        <div class="details-column">
+            <div class="info-card warning-card">
+                <h3 id="warn-title"><i class="fas fa-exclamation-triangle"></i> Critical Warnings</h3>
+                <div id="warnings-list"></div>
+            </div>
+
+            <div class="info-card pros-card">
+                <h3 id="pros-title"><i class="fas fa-check-circle"></i> Key Strengths</h3>
+                <div id="pros-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Member 2 Task: Highlighted Document Area[cite: 3] -->
+    <div class="doc-card">
+        <h3 id="doc-title"><i class="fas fa-file-alt"></i> Document Highlights</h3>
+        <p id="document-text"></p> 
+    </div>
+
+    <!-- Member 2 Task: Report Buttons[cite: 3] -->
+    <div class="action-buttons">
+        <button class="btn-copy" onclick="copyReport()">
+            <i class="fas fa-copy"></i> <span id="copy-btn-text">Copy Analysis</span>
+        </button>
+        <button class="btn-print" onclick="printReport()">
+            <i class="fas fa-print"></i> <span id="print-btn-text">Print PDF</span>
+        </button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
