@@ -2,7 +2,7 @@
 
 An AI-powered legal document analysis and bilingual insight tool designed to simplify complex legal agreements, detect hidden clauses, and provide clear summaries in both English and Urdu.
 
----
+---                      
 
 ## 🚀 Project Overview
 
