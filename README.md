@@ -4,7 +4,7 @@ An AI-powered legal document analysis and bilingual insight tool designed to sim
 
 ---                                                   
                     
-## 🚀 Project Overview
+## 🚀 Project Overview                    
 
 Legal Lens AI is built to bridge the gap between complex legalese and everyday understanding. The application allows users to review legal documents seamlessly with a dynamic, glassmorphism-styled UI. It evaluates document terms and provides a structural breakdown, including risk levels, key strengths, and critical warnings.
 
